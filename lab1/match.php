@@ -1,11 +1,24 @@
 <?php
 declare(strict_types=1);
 
-/*
-ЗАДАНИЕ 3
-- Выполните задание 2 используя управляющую конструкцию match. Результат сохраните в файле match.php.
-*/
-$day = (int) date('N');
+$day = null;
+$result = '';
+
+if (isset($_POST['date'])) {
+    $date = DateTime::createFromFormat('Y-m-d', (string) $_POST['date']);
+
+    if ($date !== false) {
+        $day = (int) $date->format('N'); // 1=понедельник … 7=воскресенье
+
+        $result = match ($day) {
+            1, 2, 3, 4, 5 => 'Это рабочий день',
+            6, 7 => 'Это выходной день',
+            default => 'Неизвестный день',
+        };
+    } else {
+        $result = 'Выберите корректную дату';
+    }
+}
 ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -22,14 +35,17 @@ $day = (int) date('N');
 </head>
 <body>
 	<h1>Конструкция match</h1>
-	<?php
-	$result = match ($day) {
-		1, 2, 3, 4, 5 => 'Это рабочий день',
-		6, 7 => 'Это выходной день',
-		default => 'Неизвестный день',
-	};
 
-	echo $result;
-	?> 
+	<form method="post">
+		<label for="date">Выберите дату:</label>
+		<input type="date" id="date" name="date" required>
+		<button type="submit">Проверить</button>
+	</form>
+
+	<?php
+	if ($result !== '') {
+		echo '<h2>' . $result . '</h2>';
+	}
+	?>
 </body>
 </html>
