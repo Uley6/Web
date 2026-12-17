@@ -60,7 +60,7 @@
         h2 {
             font-size: 1.6rem;
             margin-bottom: 20px;
-            color: #4a3f8f;
+            color: #BDECB6;
             padding-bottom: 10px;
             border-bottom: 3px solid;
             border-image: linear-gradient(90deg, #667eea, #764ba2) 1;
