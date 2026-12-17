@@ -123,7 +123,7 @@
         }
 
         .lab-section:nth-child(3) .btn {
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            background: linear-gradient(135deg, #FFBCD9 0%, #BDECB6 100%);
             box-shadow: 0 4px 15px rgba(245, 87, 108, 0.4);
         }
 
