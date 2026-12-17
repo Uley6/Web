@@ -1,15 +1,6 @@
 <?php
 declare(strict_types=1);
 
-/*
-ЗАДАНИЕ 3
-- Выполните задание 2 используя управляющую конструкцию match. Результат сохраните в файле match.php.
-- Выведите форму с календарём, где можно выбрать любой день.
-- Рабочие дни: понедельник, вторник, среда, четверг, пятница.
-- Нерабочие: суббота, воскресенье.
-- Праздничные дни не считаются нерабочими, если это будний день.
-*/
-
 $selectedDate = '';
 $result = '';
 
@@ -40,7 +31,7 @@ if (isset($_POST['date'])) {
 	<title>Конструкция match</title>
 	<style>
 		body {
-			background-color: #fff0f5;
+			background-color: #FFFFFF;
 			font-family: Arial, sans-serif;
 		}
 		form {
@@ -58,7 +49,7 @@ if (isset($_POST['date'])) {
 		}
 		button {
 			padding: 8px 16px;
-			background: #ff69b4;
+			background: #000000;
 			color: white;
 			border: none;
 			border-radius: 4px;
