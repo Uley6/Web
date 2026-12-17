@@ -50,8 +50,10 @@ $files = scandir(__DIR__);
     }
     ?>
 
-    <li><a href="../upload.php">Загрузка файлов</a></li>
+    
 </div>
+
+    <li><a href="../upload.php">Загрузка файлов</a></li>
 
 </body>
 </html>
