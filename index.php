@@ -63,7 +63,7 @@
             color: #BDECB6;
             padding-bottom: 10px;
             border-bottom: 3px solid;
-            border-image: linear-gradient(90deg, #667eea, #764ba2) 1;
+            border-image: linear-gradient(90deg, #BDECB6 0%, #98FB98) 1;
             display: inline-block;
         }
 
@@ -79,7 +79,7 @@
             padding: 16px 20px;
             text-decoration: none;
             color: #fff;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #BDECB6 0%,#98FB98 100%);
             border-radius: 12px;
             font-weight: 500;
             font-size: 1rem;
