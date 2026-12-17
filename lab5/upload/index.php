@@ -49,6 +49,8 @@ $files = scandir(__DIR__);
         }
     }
     ?>
+
+    <li><a href="../upload.php">Загрузка файлов</a></li>
 </div>
 
 </body>
