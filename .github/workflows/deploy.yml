@@ -28,7 +28,7 @@ jobs:
       - name: Deploy website
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
-          server: ${{ secrets.FTP_USERNAME }}.xsph.ru
+          server: ${{ secrets.FTP_USERNAME }}.Uley6.ru
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
 
