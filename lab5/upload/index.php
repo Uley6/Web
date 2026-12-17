@@ -2,6 +2,22 @@
 declare(strict_types=1);
 
 $files = scandir(__DIR__);
+
+function isImageFile(string $filename): bool
+{
+    $extension = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
+    return in_array($extension, ['jpg', 'jpeg', 'png', 'gif', 'webp'], true);
+}
+
+$images = [];
+$items = scandir(__DIR__);
+if ($items !== false) {
+    foreach ($items as $item) {
+        if ($item !== '.' && $item !== '..' && is_file(__DIR__ . '/' . $item) && isImageFile($item)) {
+            $images[] = $item;
+        }
+    }
+}
 ?>
 
 <!DOCTYPE html>
