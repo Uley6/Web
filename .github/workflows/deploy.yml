@@ -28,7 +28,7 @@ jobs:
       - name: Deploy website
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
-          server: ${{ secrets.FTP_USERNAME }}.Uley6.ru
+          server: ${{ secrets.FTP_USERNAME }}.xsph.ru
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
 
@@ -37,7 +37,7 @@ jobs:
 
           local-dir: ./
 
-          server-dir: ./domains/${{ secrets.FTP_USERNAME }}.Uley6.ru/public_html/
+          server-dir: ./domains/${{ secrets.FTP_USERNAME }}.xsph.ru/public_html/
 
           exclude: |
             **/.git*
