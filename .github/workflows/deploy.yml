@@ -37,7 +37,7 @@ jobs:
 
           local-dir: ./
 
-          server-dir: ./domains/${{ secrets.FTP_USERNAME }}.xsph.ru/public_html/
+          server-dir: ./domains/${{ secrets.FTP_USERNAME }}.Uley6.ru/public_html/
 
           exclude: |
             **/.git*
