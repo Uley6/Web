@@ -29,7 +29,7 @@ if (isset($_POST['date'])) {
 	<title>Конструкция match</title>
 	<style>
 		body {
-			background-color: #fff0f5;
+			background-color: #FFFFFF;
 		}
 	</style>
 </head>
