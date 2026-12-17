@@ -14,7 +14,7 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             min-height: 100vh;
-            background: linear-gradient(135deg, #FFBCD9 0%, #BDECB6 100%);
+            background: linear-gradient(135deg, #FFBCD9 0%, #98FB98 100%);
             padding: 40px 20px;
             color: #333;
         }
@@ -123,7 +123,7 @@
         }
 
         .lab-section:nth-child(3) .btn {
-            background: linear-gradient(135deg, #FFBCD9 0%, #BDECB6 100%);
+            background: linear-gradient(135deg, #FFBCD9 0%, #98FB98 100%);
             box-shadow: 0 4px 15px rgba(245, 87, 108, 0.4);
         }
 
